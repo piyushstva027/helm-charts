@@ -4,6 +4,6 @@ dependencies:
   version: 1.0.0
 - name: shared-app-images-tags
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
-  version: 1.1.1000
-digest: sha256:c72fa570f8d69b01db0d999f297bf75e1a94a063781e9aac4a5277400469907f
-generated: "2026-12-07T05:13:09.521343435Z"
+  version: 1.1.1018
+digest: sha256:e1969cc286533a0b12c40f4b1e0ec8bb936a2bde9d4018fa99f6c71815c61175
+generated: "2026-12-14T05:51:55.399108307Z"

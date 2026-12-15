@@ -4,21 +4,21 @@ dependencies:
   version: 1.1.1
 - name: postgresql-ng
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
-  version: 2.6.7
+  version: 2.6.9
 - name: pgbackup
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
   version: 1.6.1
 - name: pgmetrics
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
-  version: 2.2.0
+  version: 2.2.3
 - name: redis
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
-  version: 2.6.5
+  version: 2.6.11
 - name: owner-info
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
   version: 1.0.0
 - name: shared-app-images-tags
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
-  version: 1.1.1000
-digest: sha256:58ffdaab6c1303ee5135e3d3589aef8334a712018f5af2252b876247a710651f
-generated: "2026-12-07T05:13:05.814769683Z"
+  version: 1.1.1018
+digest: sha256:c0ab545c6659b422d71527670e8e2111185e0207051a3b433f4b7944d21a52a2
+generated: "2026-12-14T05:51:51.852539292Z"

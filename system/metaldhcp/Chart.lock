@@ -1,9 +1,9 @@
 dependencies:
 - name: metaldhcp
   repository: oci://ghcr.io/sap-cloud-infrastructure/charts
-  version: 0.0.1-20261207135539-74f84b9
+  version: 0.0.1-20261214083339-0726d26
 - name: owner-info
   repository: oci://keppel.eu-de-1.cloud.sap/ccloud-helm
   version: 1.0.0
-digest: sha256:cb2af91b5e24891e0e304026a0494ea9ec6e4861489f470c5755f920c5f10162
-generated: "2026-12-07T15:02:40.780484+01:00"
+digest: sha256:22233205970f585e2d8023f65bf0f3f911c062c2a38e703f3245cfd6e162cf8e
+generated: "2026-12-14T09:34:35.733461+01:00"
